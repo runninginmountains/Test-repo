@@ -12,7 +12,7 @@ This project is a placeholder to test README formatting, markdown rendering, and
 - Placeholder sections for customization
 - Easy to extend
 
-## 🛠️ Installation
+## 🛠️ Installation stuff
 
 ```bash
 git clone https://github.com/your-username/sample-project.git
